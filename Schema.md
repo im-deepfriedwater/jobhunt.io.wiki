@@ -16,3 +16,4 @@ JobApplicationUpdate
 - id (fk to id on job application table)
 - new_status
 - timestamp 
+
