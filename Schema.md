@@ -1,0 +1,18 @@
+User
+- userId (pk) (generated at signup)
+- name
+- email
+
+JobApplication
+- id (pk) (generated at entry)
+- position
+- company
+- url
+- date_applied (timestamp)
+- status
+- owner (fk to userId from user table)
+
+JobApplicationUpdate
+- id (fk to id on job application table)
+- new_status
+- timestamp 
