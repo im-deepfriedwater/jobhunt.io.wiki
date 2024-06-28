@@ -8,4 +8,7 @@ Optional:
 - URL
 - Notes
 - Pay
+- Pay Currency
+- Date applied (if not passed in will time stamp on the backend when submitted)
 - Status
+
