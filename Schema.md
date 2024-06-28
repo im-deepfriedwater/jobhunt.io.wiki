@@ -1,9 +1,11 @@
+## all strings unless mentioned otherwise
+
 User
 - userId (pk) (generated at signup)
 - name
 - email
 
-JobApplication
+JobApplication 
 - id (pk) (generated at entry)
 - position
 - company
@@ -11,6 +13,9 @@ JobApplication
 - date_applied (timestamp)
 - status
 - owner (fk to userId from user table)
+- pay (float?)
+- pay_currency
+- notes
 
 JobApplicationUpdate
 - id (fk to id on job application table)
